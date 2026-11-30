@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.2.0",
-  "versionCode": 24,
+  "version": "3.3.0",
+  "versionCode": 25,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16441189,
-  "sha256": "9afecbfaca1194cce1690817f4e8dda4e475ba0d47f7aba402d94034350e107a",
-  "notes": "fix(installer): SetRegView precisa ficar dentro de Section (NSIS)",
+  "sha256": "85c48599899b9742035dd8c4a7ccf09665d7684da29e9d8ac9d842a8521ab877",
+  "notes": "3.3.0: home profissional, gêneros e provedores sem falso positivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T03:55:06Z"
+  "publishedAt": "2026-11-30T04:14:13Z"
 }
