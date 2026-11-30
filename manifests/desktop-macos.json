@@ -1,0 +1,12 @@
+{
+  "app": "desktop",
+  "os": "macos",
+  "version": "3.2.0",
+  "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
+  "size": 110341393,
+  "sha256": "7d2df4238dfa85d033e6821a03142b05d310f36bc30bbd9a757cb042fe6352f2",
+  "notes": "3.2.0: atualização compatível com o app antigo (Android e Windows)",
+  "forceUpdate": false,
+  "minSupported": "1.0.0",
+  "publishedAt": "2026-11-30T03:44:01Z"
+}
