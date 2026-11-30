@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "2.0.1",
-  "versionCode": 21,
+  "version": "3.1.0",
+  "versionCode": 23,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 62997423,
-  "sha256": "868cc704429a39c77405155d24184bec48d6922d6b61afb55f82aa31fbfa606f",
-  "notes": "feat(abyss): resolve MP4 dublado no aparelho e sobe versao para 2.0.1",
+  "size": 16407825,
+  "sha256": "af5dad89e8258dfd28b55194506d8e8db87223a943002d8929b307070f24ada7",
+  "notes": "fix(catalogo): buildUrl dos episodios sem params quebrava a compilacao (default vazio explicito)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-29T22:11:36Z"
+  "publishedAt": "2026-11-30T02:16:34Z"
 }
