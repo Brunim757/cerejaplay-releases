@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.3.0",
-  "versionCode": 25,
+  "version": "3.4.0",
+  "versionCode": 26,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16441189,
-  "sha256": "85c48599899b9742035dd8c4a7ccf09665d7684da29e9d8ac9d842a8521ab877",
-  "notes": "3.3.0: home profissional, gêneros e provedores sem falso positivo",
+  "size": 16506761,
+  "sha256": "9d5c9e0c5bf91fe97e6c3b2f553f5d2b92b5b7c6775ba30dd2a91c2a2ade6c04",
+  "notes": "3.4.0: busca persistente, pular abertura/próximo episódio, inéditos ocultos e PobreFlix",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T04:14:13Z"
+  "publishedAt": "2026-11-30T05:04:35Z"
 }
