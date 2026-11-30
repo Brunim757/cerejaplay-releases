@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.5.0",
+  "version": "3.5.2",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 90752854,
-  "sha256": "edea4fac2d0eeb815aeaa5f5d4fd8df85ce5bfaa197a95e1d70220ada724bb8b",
-  "notes": "3.5.0: RedeCanais, Seriesflix e Hypeflix nativos e extrator FirePlayer/VaiQueCol",
+  "size": 129922617,
+  "sha256": "a2320f80aeedfbb2b511cf81b719025a285ad2b5825d0f41c08a29e900a29677",
+  "notes": "3.5.2: botoes 'Pular abertura'/'Proximo episodio' no tempo certo e PC abrindo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T05:44:35Z"
+  "publishedAt": "2026-11-30T17:10:42Z"
 }
