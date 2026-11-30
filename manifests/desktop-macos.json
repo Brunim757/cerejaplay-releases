@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 110341341,
-  "sha256": "1b5eb30a8b29b4b7db5929796e37b11e9359c737c1933b61b33a89606260930f",
-  "notes": "fix(installer): SetRegView precisa ficar dentro de Section (NSIS)",
+  "size": 110365214,
+  "sha256": "c315dffedaf387d627adbc2e1f357612110a78ec750979a5546b19f9e98abb3f",
+  "notes": "3.3.0: home profissional, gêneros e provedores sem falso positivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T03:52:49Z"
+  "publishedAt": "2026-11-30T04:09:59Z"
 }
