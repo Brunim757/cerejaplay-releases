@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.5.1",
-  "versionCode": 28,
+  "version": "3.5.2",
+  "versionCode": 29,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16523145,
-  "sha256": "5744b27d72ecad77bd9bc893b97c0aa75cfc1492b7728acd6e2cc3b28e9dd4c2",
-  "notes": "3.5.1: PC volta a abrir (Main no source set principal), sinopse única e libvlc empacotado",
+  "sha256": "04091ec3be28bc1e5aae774138c883337df13419f6f912a01a02c26f11d0232f",
+  "notes": "3.5.2: botoes 'Pular abertura'/'Proximo episodio' no tempo certo e PC abrindo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T16:58:48Z"
+  "publishedAt": "2026-11-30T17:07:28Z"
 }
