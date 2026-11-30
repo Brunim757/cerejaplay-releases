@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.5.0",
-  "versionCode": 27,
+  "version": "3.5.1",
+  "versionCode": 28,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16523149,
-  "sha256": "e32d280642fc735a1acc29d659cb75754a0cd7832f330946d80f01e19f92cfdf",
-  "notes": "3.5.0: RedeCanais, Seriesflix e Hypeflix nativos e extrator FirePlayer/VaiQueCol",
+  "size": 16523145,
+  "sha256": "5744b27d72ecad77bd9bc893b97c0aa75cfc1492b7728acd6e2cc3b28e9dd4c2",
+  "notes": "3.5.1: PC volta a abrir (Main no source set principal), sinopse única e libvlc empacotado",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T05:44:20Z"
+  "publishedAt": "2026-11-30T16:58:48Z"
 }
