@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.5.0",
+  "version": "3.5.2",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 110599753,
-  "sha256": "e367d10740e9fbcf2dddd41b09fb80bb052a028bb483f19813f466ec63d67bc5",
-  "notes": "3.5.0: RedeCanais, Seriesflix e Hypeflix nativos e extrator FirePlayer/VaiQueCol",
+  "size": 145983913,
+  "sha256": "3325d9cf65abb4482c802f1434f62fc22ae10375926ae8ae7d9b70b734e66c99",
+  "notes": "3.5.2: botoes 'Pular abertura'/'Proximo episodio' no tempo certo e PC abrindo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T05:39:38Z"
+  "publishedAt": "2026-11-30T17:04:56Z"
 }
