@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.5.0",
+  "version": "3.5.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 110285602,
-  "sha256": "e7eb4145ce029b85ba041948785eac60c8d017dce639427b5f927309faaa7b75",
-  "notes": "3.5.0: RedeCanais, Seriesflix e Hypeflix nativos e extrator FirePlayer/VaiQueCol",
+  "size": 117946954,
+  "sha256": "02be12f3055051238e425bb676f21a9a2a0d0579c62226f39b61fd76f5ecb012",
+  "notes": "3.5.1: PC volta a abrir (Main no source set principal), sinopse única e libvlc empacotado",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T05:41:12Z"
+  "publishedAt": "2026-11-30T16:56:40Z"
 }
