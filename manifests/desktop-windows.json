@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.2.0",
+  "version": "3.3.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 90504571,
-  "sha256": "38403fa7475d2037cc91fc37890c440503ddf38723d48d6919f34efa91cf2535",
-  "notes": "fix(installer): SetRegView precisa ficar dentro de Section (NSIS)",
+  "size": 90526010,
+  "sha256": "3971e529522db2f0824017f0db15c5291603977e1119fed9450343b3851c250a",
+  "notes": "3.3.0: home profissional, gêneros e provedores sem falso positivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T03:56:43Z"
+  "publishedAt": "2026-11-30T04:14:35Z"
 }
