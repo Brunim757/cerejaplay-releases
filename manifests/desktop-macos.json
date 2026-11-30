@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.3.0",
+  "version": "3.4.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 110365214,
-  "sha256": "c315dffedaf387d627adbc2e1f357612110a78ec750979a5546b19f9e98abb3f",
-  "notes": "3.3.0: home profissional, gêneros e provedores sem falso positivo",
+  "size": 110532819,
+  "sha256": "ad2fc0890089dc2bc0a8dc209231a81f9fe952535c61914cce819a02bad146c3",
+  "notes": "3.4.0: busca persistente, pular abertura/próximo episódio, inéditos ocultos e PobreFlix",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T04:09:59Z"
+  "publishedAt": "2026-11-30T05:01:18Z"
 }
