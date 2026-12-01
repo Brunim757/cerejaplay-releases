@@ -3,10 +3,10 @@
   "os": "linux",
   "version": "3.6.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118322851,
-  "sha256": "f970526bf20bad6823aa10a37629d2e2604c99367ad1fa965fd6ed7ebc1ccdf1",
+  "size": 118322846,
+  "sha256": "c67640c56c19d9399466631ea52e111f08cb7f24b9c74580c72c1e86b1846a85",
   "notes": "fix(provider): usa block body em PomfyProvider.revive",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T02:54:54Z"
+  "publishedAt": "2026-12-01T03:03:09Z"
 }
