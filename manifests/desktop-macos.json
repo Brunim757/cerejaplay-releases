@@ -3,10 +3,10 @@
   "os": "macos",
   "version": "3.6.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 146359260,
-  "sha256": "745a11b09123cc2b9bb8654e825088a34c1ddec34e4b864ce58461d17c9257dd",
+  "size": 146359178,
+  "sha256": "5122f45685367d7713a7e9a70492647e1140c4a30e62e9de390856d6676add96",
   "notes": "fix(provider): usa block body em PomfyProvider.revive",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T02:53:57Z"
+  "publishedAt": "2026-12-01T03:02:08Z"
 }
