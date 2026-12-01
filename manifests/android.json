@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.6.1",
-  "versionCode": 31,
+  "version": "3.6.2",
+  "versionCode": 32,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16621473,
-  "sha256": "1dd0b21b97a632b59e3b25b4a0c60da774d6ba578e00c0cd68fec946dc0293ef",
-  "notes": "docs(fontes): triagem dos 734 pendentes e 76 dominios fora do ar",
+  "size": 16654241,
+  "sha256": "457a8664c64b99c58361cda6bf207d8bc2407563bbcbc9f8071dde301e7ef444",
+  "notes": "feat(3.6.2): cache, trailers, audio PT-BR rigido, legendas e TV ao vivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T17:21:47Z"
+  "publishedAt": "2026-12-01T18:44:32Z"
 }
