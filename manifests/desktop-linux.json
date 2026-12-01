@@ -3,10 +3,10 @@
   "os": "linux",
   "version": "3.6.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118426156,
-  "sha256": "06008e8a1210638a083b7ee8d380735f352e6fe3bbe87db3104c9242f285da96",
-  "notes": "fix(player): usa setCropGeometry do libvlc (API 4.8) no ajuste de tela",
+  "size": 118426153,
+  "sha256": "695f32595e757de69f3cdbea7ca3a653fa1048c848bb21ce0342d8ef4c137577",
+  "notes": "docs(fontes): triagem dos 734 pendentes e 76 dominios fora do ar",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T17:12:04Z"
+  "publishedAt": "2026-12-01T17:23:28Z"
 }
