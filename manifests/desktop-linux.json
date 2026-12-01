@@ -3,10 +3,10 @@
   "os": "linux",
   "version": "3.6.2",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118491616,
-  "sha256": "49fb4e821d9f7e75c651d3b10b95cefab2affc65896e99d6f23ed75cecbdbb26",
+  "size": 118491615,
+  "sha256": "57aed1000c47ecfece24acf80677560fbc6284f94faf7aca4fe40ab41c753a46",
   "notes": "feat(3.6.2): cache, trailers, audio PT-BR rigido, legendas e TV ao vivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T18:43:14Z"
+  "publishedAt": "2026-12-01T18:51:08Z"
 }
