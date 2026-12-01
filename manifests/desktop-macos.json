@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.6.0",
+  "version": "3.6.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 146359178,
-  "sha256": "5122f45685367d7713a7e9a70492647e1140c4a30e62e9de390856d6676add96",
-  "notes": "fix(provider): usa block body em PomfyProvider.revive",
+  "size": 146462692,
+  "sha256": "18e796e6035971be4c5da954e6432fde83b8465fa3364e3b4bd54a48cd68f3b8",
+  "notes": "docs(fontes): triagem dos 734 pendentes e 76 dominios fora do ar",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T03:02:08Z"
+  "publishedAt": "2026-12-01T17:20:09Z"
 }
