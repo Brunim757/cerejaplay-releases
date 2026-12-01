@@ -4,9 +4,9 @@
   "versionCode": 30,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16605089,
-  "sha256": "cf95e06f79ef8233b51bafafd353f1a4a4c808318cfe3876299812c1574e8b02",
+  "sha256": "7e7e9a773fabd44592b5141b46796af29df57ccfc3d075187c1277284cde15ff",
   "notes": "fix(provider): usa block body em PomfyProvider.revive",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T02:56:29Z"
+  "publishedAt": "2026-12-01T03:04:54Z"
 }
