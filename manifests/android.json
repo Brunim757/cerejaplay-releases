@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.6.2",
-  "versionCode": 32,
+  "version": "3.6.3",
+  "versionCode": 33,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16654241,
-  "sha256": "457a8664c64b99c58361cda6bf207d8bc2407563bbcbc9f8071dde301e7ef444",
-  "notes": "feat(3.6.2): cache, trailers, audio PT-BR rigido, legendas e TV ao vivo",
+  "sha256": "f357296d752a37f0d19eb828562f6158e03684a3746ac0b1d31b69592843460a",
+  "notes": "fix(catalogo): abas Filmes/Series/Animes vazias e rolagem nao voltava ao topo (3.6.3)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T18:44:32Z"
+  "publishedAt": "2026-12-01T21:19:00Z"
 }
