@@ -4,9 +4,9 @@
   "versionCode": 31,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16621473,
-  "sha256": "768cdba3b99d86940a8dc95b527181e28a34fddef83e5ab84e72c41d5294be21",
-  "notes": "fix(player): usa setCropGeometry do libvlc (API 4.8) no ajuste de tela",
+  "sha256": "1dd0b21b97a632b59e3b25b4a0c60da774d6ba578e00c0cd68fec946dc0293ef",
+  "notes": "docs(fontes): triagem dos 734 pendentes e 76 dominios fora do ar",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T17:10:36Z"
+  "publishedAt": "2026-12-01T17:21:47Z"
 }
