@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.6.0",
+  "version": "3.6.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118322846,
-  "sha256": "c67640c56c19d9399466631ea52e111f08cb7f24b9c74580c72c1e86b1846a85",
-  "notes": "fix(provider): usa block body em PomfyProvider.revive",
+  "size": 118426156,
+  "sha256": "06008e8a1210638a083b7ee8d380735f352e6fe3bbe87db3104c9242f285da96",
+  "notes": "fix(player): usa setCropGeometry do libvlc (API 4.8) no ajuste de tela",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T03:03:09Z"
+  "publishedAt": "2026-12-01T17:12:04Z"
 }
