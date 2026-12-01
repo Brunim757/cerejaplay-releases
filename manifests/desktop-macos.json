@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.6.1",
+  "version": "3.6.2",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 146462692,
-  "sha256": "18e796e6035971be4c5da954e6432fde83b8465fa3364e3b4bd54a48cd68f3b8",
-  "notes": "docs(fontes): triagem dos 734 pendentes e 76 dominios fora do ar",
+  "size": 146528272,
+  "sha256": "c50d6819ec8c1ce4eac8ae71d6a3b6eecc2d069774a7ddf6974dbb3e8026bde7",
+  "notes": "feat(3.6.2): cache, trailers, audio PT-BR rigido, legendas e TV ao vivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T17:20:09Z"
+  "publishedAt": "2026-12-01T18:59:59Z"
 }
