@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.5.2",
+  "version": "3.6.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 117947737,
-  "sha256": "e3cf63aa936afc82e0f4da7644829dece7c08c43a214470a1ac58ca430dbb507",
-  "notes": "3.5.2: botoes 'Pular abertura'/'Proximo episodio' no tempo certo e PC abrindo",
+  "size": 118322851,
+  "sha256": "f970526bf20bad6823aa10a37629d2e2604c99367ad1fa965fd6ed7ebc1ccdf1",
+  "notes": "fix(provider): usa block body em PomfyProvider.revive",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-11-30T17:06:12Z"
+  "publishedAt": "2026-12-01T02:54:54Z"
 }
