@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.6.1",
+  "version": "3.6.2",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118426153,
-  "sha256": "695f32595e757de69f3cdbea7ca3a653fa1048c848bb21ce0342d8ef4c137577",
-  "notes": "docs(fontes): triagem dos 734 pendentes e 76 dominios fora do ar",
+  "size": 118491616,
+  "sha256": "49fb4e821d9f7e75c651d3b10b95cefab2affc65896e99d6f23ed75cecbdbb26",
+  "notes": "feat(3.6.2): cache, trailers, audio PT-BR rigido, legendas e TV ao vivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T17:23:28Z"
+  "publishedAt": "2026-12-01T18:43:14Z"
 }
