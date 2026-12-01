@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.6.0",
+  "version": "3.6.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 130312204,
-  "sha256": "fe53f13cabc9091dcd21e5ec5b67fdeff99b053ff1e9a53a23380b39cf52b9c9",
-  "notes": "fix(provider): usa block body em PomfyProvider.revive",
+  "size": 130383842,
+  "sha256": "cd986a5b7a1feae13c6b542cb277d7215cacfb9ffcd9996a65966f0ed9109f20",
+  "notes": "fix(player): usa setCropGeometry do libvlc (API 4.8) no ajuste de tela",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T03:07:58Z"
+  "publishedAt": "2026-12-01T17:14:12Z"
 }
