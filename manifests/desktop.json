@@ -1,11 +1,11 @@
 {
   "app": "desktop",
-  "version": "3.6.6",
+  "version": "3.6.7",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 130763387,
-  "sha256": "d40dd8405a802f0e6e33c09340edaa58fd83a16015855c6f92e1deddb21eeca6",
-  "notes": "feat(pc): barra de controles se esconde sozinha e some da tela",
+  "size": 130791231,
+  "sha256": "e6d2c1ca99fb7a496b18661ac5002e80434d8a82009a6b142e80349b88258476",
+  "notes": "feat(3.6.7): episodio de anime pela temporada certa, dominios novos de provedores e remove Tomato",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T03:48:10Z"
+  "publishedAt": "2026-12-02T04:50:08Z"
 }
