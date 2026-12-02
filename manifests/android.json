@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.6.7",
-  "versionCode": 37,
+  "version": "3.7.0",
+  "versionCode": 38,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16670625,
-  "sha256": "f43dff7d37e9a53ec73088eb7d2af2e32508505e4c478c147988815ffdbd7796",
-  "notes": "feat(3.6.7): episodio de anime pela temporada certa, dominios novos de provedores e remove Tomato",
+  "size": 16736161,
+  "sha256": "5da8c879ff3eef35c15351cccd40394498a9c7d9cafb2aad26d01f42d5aae507",
+  "notes": "fix(3.7.0): passa o status para o TopBar do player (selo DUB/LEG)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T04:47:19Z"
+  "publishedAt": "2026-12-02T06:29:23Z"
 }
