@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.6.6",
+  "version": "3.6.7",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118781061,
-  "sha256": "4a5a99082411fc71fdb0e5f76f05bdae05960ebe383f1301c2908c3585294b52",
-  "notes": "feat(pc): barra de controles se esconde sozinha e some da tela",
+  "size": 118797693,
+  "sha256": "acc9f49a5ccc5c317e0a2e551530e2060f41d0d6462d3d205d957f6828b40447",
+  "notes": "feat(3.6.7): episodio de anime pela temporada certa, dominios novos de provedores e remove Tomato",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T03:45:40Z"
+  "publishedAt": "2026-12-02T04:45:55Z"
 }
