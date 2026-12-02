@@ -1,11 +1,11 @@
 {
   "app": "desktop",
-  "version": "3.6.4",
+  "version": "3.6.5",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 130740985,
-  "sha256": "1dda9afb9a979d7ce31e2b9a56e08b5aaaefc0082e9c2d8d5ccceda0cf4a26fc",
-  "notes": "fix(player): legenda liga/desliga, pausa no PC e paridade PC/mobile (3.6.4)",
+  "size": 130726973,
+  "sha256": "639f0fe1cdf5ee4653be7b5fcc11a9fbca30bc55e21c435e4b03685ebe06cf4f",
+  "notes": "feat(pc): controles visiveis abaixo do video (fim do botao direito)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T03:27:51Z"
+  "publishedAt": "2026-12-02T03:38:42Z"
 }
