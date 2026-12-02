@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.7.2",
+  "version": "3.7.3",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118963248,
-  "sha256": "63818c9c33163e02d8e4c41b5e7e3cba9153c104c03cdff004296582fe2f73a6",
-  "notes": "fix(3.7.2): remove o Icefy (Cloudflare + upstream 429, nao serve nada util)",
+  "size": 118989188,
+  "sha256": "3e5f804469a3e37326973859c444d0263fef84e02f9efb718d3f45bccb3a4840",
+  "notes": "fix(3.7.3): decifra as playlists do Flixcloud e faz o ReAnime tocar de verdade",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T15:16:39Z"
+  "publishedAt": "2026-12-02T16:11:59Z"
 }
