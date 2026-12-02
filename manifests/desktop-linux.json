@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.7.3",
+  "version": "3.7.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118989188,
-  "sha256": "3e5f804469a3e37326973859c444d0263fef84e02f9efb718d3f45bccb3a4840",
-  "notes": "fix(3.7.3): decifra as playlists do Flixcloud e faz o ReAnime tocar de verdade",
+  "size": 118979609,
+  "sha256": "dc9f8893d1cb8a9d0b1437bb9a226a8137969e717b0235c215e2bfffb8b3e2c9",
+  "notes": "fix(3.7.4): player mais estavel e sessao que nao cai com a rede",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T16:11:59Z"
+  "publishedAt": "2026-12-02T18:52:51Z"
 }
