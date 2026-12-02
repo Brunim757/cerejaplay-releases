@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.6.5",
+  "version": "3.6.6",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 130726973,
-  "sha256": "639f0fe1cdf5ee4653be7b5fcc11a9fbca30bc55e21c435e4b03685ebe06cf4f",
-  "notes": "feat(pc): controles visiveis abaixo do video (fim do botao direito)",
+  "size": 130763387,
+  "sha256": "d40dd8405a802f0e6e33c09340edaa58fd83a16015855c6f92e1deddb21eeca6",
+  "notes": "feat(pc): barra de controles se esconde sozinha e some da tela",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T03:38:42Z"
+  "publishedAt": "2026-12-02T03:48:10Z"
 }
