@@ -4,9 +4,9 @@
   "versionCode": 42,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16736161,
-  "sha256": "c8e2abeecf48738e8cd98263392f255f7053521dd55e12542233a95a7da60135",
+  "sha256": "9a6bb94d3f529181f6d4ad58d9142f1c7049ec27c19341349803c2f4e82d09c4",
   "notes": "fix(3.7.4): player mais estavel e sessao que nao cai com a rede",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T18:52:23Z"
+  "publishedAt": "2026-12-02T19:07:39Z"
 }
