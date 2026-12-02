@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.0",
-  "versionCode": 38,
+  "version": "3.7.1",
+  "versionCode": 39,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16736161,
-  "sha256": "5da8c879ff3eef35c15351cccd40394498a9c7d9cafb2aad26d01f42d5aae507",
-  "notes": "fix(3.7.0): passa o status para o TopBar do player (selo DUB/LEG)",
+  "sha256": "44e7473d869a4249da55b1d80170cf9b8c18dcef25673e2e1826df1698ca6e3e",
+  "notes": "fix(3.7.1): remove CineSu morto e amplia os alvos do diagnostico",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T06:29:23Z"
+  "publishedAt": "2026-12-02T10:26:29Z"
 }
