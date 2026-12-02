@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.6.3",
-  "versionCode": 33,
+  "version": "3.6.4",
+  "versionCode": 34,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16654241,
-  "sha256": "f357296d752a37f0d19eb828562f6158e03684a3746ac0b1d31b69592843460a",
-  "notes": "fix(catalogo): abas Filmes/Series/Animes vazias e rolagem nao voltava ao topo (3.6.3)",
+  "sha256": "aebcb143448d321e1e3fae2f787d0f476b3d9053bd5e26c01bd44e2af15122b1",
+  "notes": "fix(player): legenda liga/desliga, pausa no PC e paridade PC/mobile (3.6.4)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T21:19:00Z"
+  "publishedAt": "2026-12-02T03:23:34Z"
 }
