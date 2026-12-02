@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.7.0",
+  "version": "3.7.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147013136,
-  "sha256": "a1b25570717de261688775ed7c43fdce9b55cbc169b14dda4e320d28ec2aaead",
-  "notes": "fix(3.7.0): passa o status para o TopBar do player (selo DUB/LEG)",
+  "size": 147011127,
+  "sha256": "4caadc5defcf362a400978edcc96dec805e61afaa82946b202033bf402a9c9bf",
+  "notes": "fix(3.7.1): remove CineSu morto e amplia os alvos do diagnostico",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T06:26:58Z"
+  "publishedAt": "2026-12-02T10:29:41Z"
 }
