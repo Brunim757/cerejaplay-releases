@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.6.4",
-  "versionCode": 34,
+  "version": "3.6.5",
+  "versionCode": 35,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16654241,
-  "sha256": "aebcb143448d321e1e3fae2f787d0f476b3d9053bd5e26c01bd44e2af15122b1",
-  "notes": "fix(player): legenda liga/desliga, pausa no PC e paridade PC/mobile (3.6.4)",
+  "sha256": "9f93473c66dc324ae0dd14609138fe76cf294834a28c867950a561101f0d25a4",
+  "notes": "feat(pc): controles visiveis abaixo do video (fim do botao direito)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T03:23:34Z"
+  "publishedAt": "2026-12-02T03:35:42Z"
 }
