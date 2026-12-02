@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.6.2",
+  "version": "3.6.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 146528272,
-  "sha256": "c50d6819ec8c1ce4eac8ae71d6a3b6eecc2d069774a7ddf6974dbb3e8026bde7",
-  "notes": "feat(3.6.2): cache, trailers, audio PT-BR rigido, legendas e TV ao vivo",
+  "size": 146789021,
+  "sha256": "b7050f413c776c6787fbc631c30b8dafcd667032ea13d9f4abd80e650cdb6ca7",
+  "notes": "fix(player): legenda liga/desliga, pausa no PC e paridade PC/mobile (3.6.4)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-01T18:59:59Z"
+  "publishedAt": "2026-12-02T03:23:16Z"
 }
