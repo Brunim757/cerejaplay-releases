@@ -2,10 +2,10 @@
   "app": "desktop",
   "version": "3.7.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 130941418,
-  "sha256": "71f47a9d455287520bbbdba0052675eb1dca6d6bbc62519874c6340746df617e",
+  "size": 130955506,
+  "sha256": "97ed0c71e2795ec9714825dc9f0a70d1366fe7129d0eaf9e80458a28cf2a51a3",
   "notes": "fix(3.7.4): player mais estavel e sessao que nao cai com a rede",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T18:55:42Z"
+  "publishedAt": "2026-12-02T19:17:20Z"
 }
