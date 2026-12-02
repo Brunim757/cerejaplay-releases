@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.3",
-  "versionCode": 41,
+  "version": "3.7.4",
+  "versionCode": 42,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16736161,
-  "sha256": "cefe77aab97cd476f0ae63b02e0744196cd3659b71687645757ae186041d3659",
-  "notes": "fix(3.7.3): decifra as playlists do Flixcloud e faz o ReAnime tocar de verdade",
+  "sha256": "c8e2abeecf48738e8cd98263392f255f7053521dd55e12542233a95a7da60135",
+  "notes": "fix(3.7.4): player mais estavel e sessao que nao cai com a rede",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T16:11:39Z"
+  "publishedAt": "2026-12-02T18:52:23Z"
 }
