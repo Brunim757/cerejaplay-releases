@@ -3,10 +3,10 @@
   "os": "linux",
   "version": "3.7.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 118979609,
-  "sha256": "dc9f8893d1cb8a9d0b1437bb9a226a8137969e717b0235c215e2bfffb8b3e2c9",
+  "size": 118979611,
+  "sha256": "03817b1a13b56dab2608fd374fdfd049a2f251aa83484bdabf2b31b920bdcb49",
   "notes": "fix(3.7.4): player mais estavel e sessao que nao cai com a rede",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T18:52:51Z"
+  "publishedAt": "2026-12-02T19:07:43Z"
 }
