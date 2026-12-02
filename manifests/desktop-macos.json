@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.6.7",
+  "version": "3.7.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 146833963,
-  "sha256": "8ad0fa27d2833c88659afab7647c295d26b248f48b261702718fe0a22fa976dd",
-  "notes": "feat(3.6.7): episodio de anime pela temporada certa, dominios novos de provedores e remove Tomato",
+  "size": 147013136,
+  "sha256": "a1b25570717de261688775ed7c43fdce9b55cbc169b14dda4e320d28ec2aaead",
+  "notes": "fix(3.7.0): passa o status para o TopBar do player (selo DUB/LEG)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T04:45:34Z"
+  "publishedAt": "2026-12-02T06:26:58Z"
 }
