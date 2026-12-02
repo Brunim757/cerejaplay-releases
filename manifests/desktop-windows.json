@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.7.1",
+  "version": "3.7.2",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 130956634,
-  "sha256": "5c9db5f2c620ad4f78c2a35de4e70acb154c47e455fe5aab3fa72eb48bc1d046",
-  "notes": "fix(3.7.1): remove CineSu morto e amplia os alvos do diagnostico",
+  "size": 130918598,
+  "sha256": "0a9065423246275254f44a6e70a78a4c50d94777d906391c84d98a86007ffa73",
+  "notes": "fix(3.7.2): remove o Icefy (Cloudflare + upstream 429, nao serve nada util)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T10:30:22Z"
+  "publishedAt": "2026-12-02T15:17:06Z"
 }
