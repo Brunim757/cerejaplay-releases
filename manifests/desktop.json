@@ -1,11 +1,11 @@
 {
   "app": "desktop",
-  "version": "3.7.6",
+  "version": "3.7.7",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 131371356,
-  "sha256": "c9f6b33d7c7d263a0f75929cf34394b50105300d6e86f8e210d283f783e3d326",
-  "notes": "fix(3.7.6): episodios de anime na temporada certa e proximo automatico",
+  "size": 131384945,
+  "sha256": "e7e5ab6aeed1e2fa21c61a415c8430510659776acc97b276ac4e8caa4bc922f6",
+  "notes": "feat(3.7.7): setas de episodio no player e franquia de anime unificada",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T12:08:28Z"
+  "publishedAt": "2026-12-03T12:38:03Z"
 }
