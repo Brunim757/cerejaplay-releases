@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.7.5",
+  "version": "3.7.6",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119257401,
-  "sha256": "26bda62d965107b3822968ea27a74f4358c13cce949c29f3d379fcbf566038a6",
-  "notes": "feat(3.7.5): botao de apoio com chave PIX e QR Code",
+  "size": 119275436,
+  "sha256": "02af5de186cf3fa6bd8f40472e5d6eb7aaf18ae6ae9ef0933227e36274c5c79e",
+  "notes": "fix(3.7.6): episodios de anime na temporada certa e proximo automatico",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T19:35:39Z"
+  "publishedAt": "2026-12-03T12:04:34Z"
 }
