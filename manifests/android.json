@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.9",
-  "versionCode": 47,
+  "version": "3.7.10",
+  "versionCode": 48,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16785313,
-  "sha256": "bfeb82647e875b07901abd64db525fa409bb3ece22a8490efc5b5e533ee5e54c",
-  "notes": "feat(3.7.9): corrige legenda do player e adiciona provedor Mega Filmes HD",
+  "size": 16801709,
+  "sha256": "e2d36b1adc73aa85321529ddc1d48147914b91e71598d0422c8d10b48bb09863",
+  "notes": "fix(ui): fecha a funcao do diagnostico (chave faltando)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T19:09:46Z"
+  "publishedAt": "2026-12-03T20:05:28Z"
 }
