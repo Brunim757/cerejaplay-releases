@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.7.8",
+  "version": "3.7.9",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147326412,
-  "sha256": "053db0e24b561a72f3a58e218aa77acbd304bb429410b4823851f8c417da16a3",
-  "notes": "fix(3.7.8): esconde fichas vazias do TMDB na busca e nas grades",
+  "size": 147387494,
+  "sha256": "5b4b8950416c4ba29e80c8d22211ef94e7b8e2a054c50741b412deadf15ae8be",
+  "notes": "feat(3.7.9): corrige legenda do player e adiciona provedor Mega Filmes HD",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T14:10:23Z"
+  "publishedAt": "2026-12-03T19:13:38Z"
 }
