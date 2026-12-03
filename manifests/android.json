@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.6",
-  "versionCode": 44,
+  "version": "3.7.7",
+  "versionCode": 45,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16752545,
-  "sha256": "57bbbf39cd7dfaf788eea2ad192eed9a4e039b0ee032b295e1d577afcde03c2a",
-  "notes": "fix(3.7.6): episodios de anime na temporada certa e proximo automatico",
+  "size": 16768929,
+  "sha256": "b8df5f2e2415dbc23674f9ffd7c4639ecfc7f6167b9efa4640f883b56aed96d1",
+  "notes": "feat(3.7.7): setas de episodio no player e franquia de anime unificada",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T12:05:29Z"
+  "publishedAt": "2026-12-03T12:34:27Z"
 }
