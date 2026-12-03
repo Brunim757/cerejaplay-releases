@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.8",
-  "versionCode": 46,
+  "version": "3.7.9",
+  "versionCode": 47,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16768929,
-  "sha256": "636917a6da4cad06d005c834d00778f38ef3685c903af2dc26292943a9014322",
-  "notes": "fix(3.7.8): esconde fichas vazias do TMDB na busca e nas grades",
+  "size": 16785313,
+  "sha256": "bfeb82647e875b07901abd64db525fa409bb3ece22a8490efc5b5e533ee5e54c",
+  "notes": "feat(3.7.9): corrige legenda do player e adiciona provedor Mega Filmes HD",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T14:06:00Z"
+  "publishedAt": "2026-12-03T19:09:46Z"
 }
