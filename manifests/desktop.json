@@ -2,10 +2,10 @@
   "app": "desktop",
   "version": "3.7.10",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 131516859,
-  "sha256": "0d4920fb61112979985fccdc45f5c63f7faa110ea9289e79f6673f7237f0bac4",
-  "notes": "fix(ui): fecha a funcao do diagnostico (chave faltando)",
+  "size": 131520182,
+  "sha256": "e34d1c9968ac34cd6c6b6aaaf0d77ca3ec0e1104e64cced8e5b53349b95ab7b7",
+  "notes": "feat(diagnostico): acha titulo que TODOS os provedores tem antes de julgar saude",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T20:08:23Z"
+  "publishedAt": "2026-12-03T20:20:31Z"
 }
