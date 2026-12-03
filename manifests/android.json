@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.11",
-  "versionCode": 49,
+  "version": "3.8.0",
+  "versionCode": 50,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16801705,
-  "sha256": "5ddd191e5529bb565ea1d648261f1cf2270b28bfd8ad05af3280376970d4d7c0",
-  "notes": "fix(3.7.11): suaviza o video e conserta o trailer do YouTube",
+  "size": 16916385,
+  "sha256": "4aa5d7c80511fde3583d74b6e184027e44c94ee9676699879a08eff4ab22565a",
+  "notes": "feat(3.8.0): leitor de livros embutido e novos provedores",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T20:27:09Z"
+  "publishedAt": "2026-12-03T23:38:44Z"
 }
