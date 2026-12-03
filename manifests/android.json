@@ -4,9 +4,9 @@
   "versionCode": 48,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16801709,
-  "sha256": "e2d36b1adc73aa85321529ddc1d48147914b91e71598d0422c8d10b48bb09863",
-  "notes": "fix(ui): fecha a funcao do diagnostico (chave faltando)",
+  "sha256": "2d49fe2dabbf1f43ccb5ef0442f7c82a537fa82828bd4a5377f5e71f879f1f8a",
+  "notes": "feat(diagnostico): acha titulo que TODOS os provedores tem antes de julgar saude",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T20:05:28Z"
+  "publishedAt": "2026-12-03T20:16:52Z"
 }
