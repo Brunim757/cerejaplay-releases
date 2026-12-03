@@ -3,10 +3,10 @@
   "os": "linux",
   "version": "3.7.10",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119407971,
-  "sha256": "21de5a14735fc6af1486c4afe0d939c5f1deb0f4dda97cde5b3cdb9d7a0d4bee",
-  "notes": "fix(ui): fecha a funcao do diagnostico (chave faltando)",
+  "size": 119426050,
+  "sha256": "0b3893916d77effcdc90be0a3ad30982c72e6b98f079e2b44fb19ae8e703f236",
+  "notes": "feat(diagnostico): acha titulo que TODOS os provedores tem antes de julgar saude",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T20:04:58Z"
+  "publishedAt": "2026-12-03T20:16:28Z"
 }
