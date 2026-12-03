@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.7.10",
+  "version": "3.8.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147463374,
-  "sha256": "d23c0a11f029c5f97abb280a815697b29ca51ce58a9575200a254b0969f482af",
-  "notes": "feat(diagnostico): acha titulo que TODOS os provedores tem antes de julgar saude",
+  "size": 147903731,
+  "sha256": "0480750946bf730beb67a025ee02d70151aa9a2e5eeb15ebdafa97778ffa697a",
+  "notes": "feat(3.8.0): leitor de livros embutido e novos provedores",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T20:15:14Z"
+  "publishedAt": "2026-12-03T23:37:02Z"
 }
