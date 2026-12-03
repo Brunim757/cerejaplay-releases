@@ -1,11 +1,11 @@
 {
   "app": "desktop",
-  "version": "3.7.8",
+  "version": "3.7.9",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 131408048,
-  "sha256": "a06d6ce289cba433b1a38eb794c341be9e4b8fa618188fef9ba01d26c9085a73",
-  "notes": "fix(3.7.8): esconde fichas vazias do TMDB na busca e nas grades",
+  "size": 131461244,
+  "sha256": "db55be46e68bf77542d4f84fd10efe2c97cb85ee3099081ffc2aedb65d65440f",
+  "notes": "feat(3.7.9): corrige legenda do player e adiciona provedor Mega Filmes HD",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T14:10:34Z"
+  "publishedAt": "2026-12-03T19:11:46Z"
 }
