@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.5",
-  "versionCode": 43,
+  "version": "3.7.6",
+  "versionCode": 44,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16752545,
-  "sha256": "d97d886d1e4f2c7a529390ffdb2c536b2f9e1bc897b118fe8df5244021b4a736",
-  "notes": "feat(3.7.5): botao de apoio com chave PIX e QR Code",
+  "sha256": "57bbbf39cd7dfaf788eea2ad192eed9a4e039b0ee032b295e1d577afcde03c2a",
+  "notes": "fix(3.7.6): episodios de anime na temporada certa e proximo automatico",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T19:36:52Z"
+  "publishedAt": "2026-12-03T12:05:29Z"
 }
