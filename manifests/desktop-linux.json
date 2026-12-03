@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.7.7",
+  "version": "3.7.8",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119289345,
-  "sha256": "71b029d3f50160090e733f6aa560dd711f03f555428caefc32507fc5f789b169",
-  "notes": "feat(3.7.7): setas de episodio no player e franquia de anime unificada",
+  "size": 119289583,
+  "sha256": "cac974e59550f77f29387896ea209277c979a91d281d15230304dac45d639cc6",
+  "notes": "fix(3.7.8): esconde fichas vazias do TMDB na busca e nas grades",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T12:34:23Z"
+  "publishedAt": "2026-12-03T14:06:07Z"
 }
