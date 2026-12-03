@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.7.6",
+  "version": "3.7.7",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147312754,
-  "sha256": "7dd2abac3efcb158bbb3cf707d879b7a330d9584d6e8abef4f9b2704e99b41f9",
-  "notes": "fix(3.7.6): episodios de anime na temporada certa e proximo automatico",
+  "size": 147326402,
+  "sha256": "9eac984c75547918d900b2b41b2153baa4714d1038991e7d5d9a56fe34f1934e",
+  "notes": "feat(3.7.7): setas de episodio no player e franquia de anime unificada",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T12:03:50Z"
+  "publishedAt": "2026-12-03T12:33:07Z"
 }
