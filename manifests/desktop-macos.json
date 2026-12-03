@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.7.5",
+  "version": "3.7.6",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147294254,
-  "sha256": "2f14990b7d6e076134fb8e2c82d1e8f62a969723d218d105ca3d712d5ff49f98",
-  "notes": "feat(3.7.5): botao de apoio com chave PIX e QR Code",
+  "size": 147312754,
+  "sha256": "7dd2abac3efcb158bbb3cf707d879b7a330d9584d6e8abef4f9b2704e99b41f9",
+  "notes": "fix(3.7.6): episodios de anime na temporada certa e proximo automatico",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-02T20:02:31Z"
+  "publishedAt": "2026-12-03T12:03:50Z"
 }
