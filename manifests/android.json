@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.10",
-  "versionCode": 48,
+  "version": "3.7.11",
+  "versionCode": 49,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16801709,
-  "sha256": "2d49fe2dabbf1f43ccb5ef0442f7c82a537fa82828bd4a5377f5e71f879f1f8a",
-  "notes": "feat(diagnostico): acha titulo que TODOS os provedores tem antes de julgar saude",
+  "size": 16801705,
+  "sha256": "5ddd191e5529bb565ea1d648261f1cf2270b28bfd8ad05af3280376970d4d7c0",
+  "notes": "fix(3.7.11): suaviza o video e conserta o trailer do YouTube",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T20:16:52Z"
+  "publishedAt": "2026-12-03T20:27:09Z"
 }
