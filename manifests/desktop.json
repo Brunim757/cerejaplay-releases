@@ -1,11 +1,11 @@
 {
   "app": "desktop",
-  "version": "3.7.11",
+  "version": "3.8.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 131533504,
-  "sha256": "4e409992f17e963ac055d0a054884195c4bea45496e421288d5c83f371eac365",
-  "notes": "fix(3.7.11): suaviza o video e conserta o trailer do YouTube",
+  "size": 131932299,
+  "sha256": "003384c9b9c9e14c9fc9064505350db3f9dab7e62d3f31d05f7f9e0ff4e82c98",
+  "notes": "feat(3.8.0): leitor de livros embutido e novos provedores",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T20:30:01Z"
+  "publishedAt": "2026-12-03T23:39:37Z"
 }
