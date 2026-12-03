@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.7.7",
-  "versionCode": 45,
+  "version": "3.7.8",
+  "versionCode": 46,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 16768929,
-  "sha256": "b8df5f2e2415dbc23674f9ffd7c4639ecfc7f6167b9efa4640f883b56aed96d1",
-  "notes": "feat(3.7.7): setas de episodio no player e franquia de anime unificada",
+  "sha256": "636917a6da4cad06d005c834d00778f38ef3685c903af2dc26292943a9014322",
+  "notes": "fix(3.7.8): esconde fichas vazias do TMDB na busca e nas grades",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T12:34:27Z"
+  "publishedAt": "2026-12-03T14:06:00Z"
 }
