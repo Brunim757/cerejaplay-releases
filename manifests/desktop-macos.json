@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.7.9",
+  "version": "3.7.10",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147387494,
-  "sha256": "5b4b8950416c4ba29e80c8d22211ef94e7b8e2a054c50741b412deadf15ae8be",
-  "notes": "feat(3.7.9): corrige legenda do player e adiciona provedor Mega Filmes HD",
+  "size": 147463374,
+  "sha256": "d23c0a11f029c5f97abb280a815697b29ca51ce58a9575200a254b0969f482af",
+  "notes": "feat(diagnostico): acha titulo que TODOS os provedores tem antes de julgar saude",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T19:13:38Z"
+  "publishedAt": "2026-12-03T20:15:14Z"
 }
