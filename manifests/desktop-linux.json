@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.7.11",
+  "version": "3.8.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119429631,
-  "sha256": "b2067f96e6616796c9baa847c8aef260f64ffb8e47d1aebf5bc660d90b2659cd",
-  "notes": "fix(3.7.11): suaviza o video e conserta o trailer do YouTube",
+  "size": 119865575,
+  "sha256": "7edb8e5e9621e609f69eb74842dcc67e191052571472835b12dc9dcd23e3b20b",
+  "notes": "feat(3.8.0): leitor de livros embutido e novos provedores",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T20:28:51Z"
+  "publishedAt": "2026-12-03T23:36:49Z"
 }
