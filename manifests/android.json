@@ -4,9 +4,9 @@
   "versionCode": 53,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 17165821,
-  "sha256": "cb38feccc94e2f78f1b06f78cfadabecda2fcd88f75056de9e8715f44e60ec6d",
-  "notes": "texto(perfil): tira nomes de API e explica audio/skip em linguagem simples",
+  "sha256": "2d01ffb2a9bb9aae154eff616df213fe52f4107449a6b5a24d710ca8b0853f0e",
+  "notes": "nav(explorar): cria aba Explorar com busca integrada e reorganiza a navegacao",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T04:15:21Z"
+  "publishedAt": "2026-12-04T04:21:49Z"
 }
