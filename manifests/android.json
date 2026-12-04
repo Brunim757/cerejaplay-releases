@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.8.0",
-  "versionCode": 50,
+  "version": "3.8.1",
+  "versionCode": 51,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16949153,
-  "sha256": "cb0a46b5b500b6851af16d05ae7dbffcdc63f8f6d5142b46972dd08031c108cf",
-  "notes": "feat(livros): estante unica, metadado separado do arquivo e leitor EPUB/PDF/CBZ",
+  "size": 16850849,
+  "sha256": "9db73c13f2f1379c9f4a94b39d0f277ff4b8182319791659d90346a5dd371157",
+  "notes": "fix(ui): barra de categorias em linha unica que cabe na tela",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T00:56:49Z"
+  "publishedAt": "2026-12-04T01:30:12Z"
 }
