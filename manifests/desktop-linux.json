@@ -3,10 +3,10 @@
   "os": "linux",
   "version": "3.9.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119649584,
-  "sha256": "5c4f5aa07a8750e90ffa867401d5e6a46c8d27b2e444fb92d23ff30dfc09af1e",
-  "notes": "texto(perfil): tira nomes de API e explica audio/skip em linguagem simples",
+  "size": 119697233,
+  "sha256": "cfc498ff978c4f3373071f8fa18d48afb9ecdb14f181a040f86630cd99d90c62",
+  "notes": "nav(explorar): cria aba Explorar com busca integrada e reorganiza a navegacao",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T04:14:14Z"
+  "publishedAt": "2026-12-04T04:21:41Z"
 }
