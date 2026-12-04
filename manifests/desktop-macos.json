@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.10.1",
+  "version": "3.10.2",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147774856,
-  "sha256": "35bcb1b60bba7de3b915532f4df1d72c2836e2ca61c7a7a325b58708439dc645",
-  "notes": "chore(3.10.1): bump versao apos a correcao da Inicio (versionCode 55)",
+  "size": 148045217,
+  "sha256": "a8cb87672437d5afa3c03bf9db092e57955fa341256e6b470270da60c67abef4",
+  "notes": "explorar(3.10.2): categoria Mangas com generos, detalhe e leitor",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T06:12:57Z"
+  "publishedAt": "2026-12-04T06:40:09Z"
 }
