@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.9.0",
+  "version": "3.9.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119647581,
-  "sha256": "10dcec6b58f58bfff697096236c57141bea8f719a9cec54003c7ed7387f250a4",
-  "notes": "fix(3.9.0): compila no Android e no PC",
+  "size": 119647820,
+  "sha256": "75d0924db5cf9b373a70b61b02adac90f625273e9da841018234924b97a5b142",
+  "notes": "fix(catalogo): filtro de genero de anime nao retorna mais 400",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T02:05:05Z"
+  "publishedAt": "2026-12-04T03:14:58Z"
 }
