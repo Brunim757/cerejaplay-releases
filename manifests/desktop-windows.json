@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.8.0",
+  "version": "3.8.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 135639807,
-  "sha256": "640214b17baa60db85547ca0271f9556c900c822c5edeed98025cc532ff840a6",
-  "notes": "feat(livros): estante unica, metadado separado do arquivo e leitor EPUB/PDF/CBZ",
+  "size": 131710571,
+  "sha256": "8dffd9c30483c80f77a581b8ebf45db3584f4da20213a146f6310524b854a61c",
+  "notes": "fix(ui): barra de categorias em linha unica que cabe na tela",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T00:59:24Z"
+  "publishedAt": "2026-12-04T01:30:36Z"
 }
