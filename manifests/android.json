@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.8.1",
-  "versionCode": 51,
+  "version": "3.9.0",
+  "versionCode": 52,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 16850849,
-  "sha256": "9db73c13f2f1379c9f4a94b39d0f277ff4b8182319791659d90346a5dd371157",
-  "notes": "fix(ui): barra de categorias em linha unica que cabe na tela",
+  "size": 17165821,
+  "sha256": "1a96c15c516421c4481fede596443b8a971abe853e69b5caedf623934532c14b",
+  "notes": "fix(3.9.0): compila no Android e no PC",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T01:30:12Z"
+  "publishedAt": "2026-12-04T02:05:42Z"
 }
