@@ -1,11 +1,11 @@
 {
   "app": "desktop",
-  "version": "3.9.0",
+  "version": "3.9.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 131748372,
-  "sha256": "1dc73796895d3dfda91359f7491493bcc5c0abeff38f58741b4133225e3c9594",
-  "notes": "fix(3.9.0): compila no Android e no PC",
+  "size": 131756253,
+  "sha256": "9d7ab2da1cf1837a71bb5d7f075fb77fe2c3837b7c4ed54df6204fcea29e2e35",
+  "notes": "fix(catalogo): filtro de genero de anime nao retorna mais 400",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T02:07:58Z"
+  "publishedAt": "2026-12-04T03:18:15Z"
 }
