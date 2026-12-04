@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.10.0",
+  "version": "3.10.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 131843780,
-  "sha256": "68f32704d0af6002d4f3863979d3d645811f1b63e9fa7aff4fda9376f8608a55",
-  "notes": "inicio(3.10.0): trilhos Recomendações, Continuar assistindo, Em alta e Novidades",
+  "size": 131843007,
+  "sha256": "4d59984ccd532d074938c2155358e0d226c0544601dd0df0026aff8b5b2fc0ec",
+  "notes": "chore(3.10.1): bump versao apos a correcao da Inicio (versionCode 55)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T06:00:34Z"
+  "publishedAt": "2026-12-04T06:18:34Z"
 }
