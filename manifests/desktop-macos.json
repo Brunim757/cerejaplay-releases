@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.8.0",
+  "version": "3.8.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 151626616,
-  "sha256": "42977bf1c23c42ea95dd383a5f52891837ecb6bebd9a9b6246b9703e52360c8d",
-  "notes": "feat(livros): estante unica, metadado separado do arquivo e leitor EPUB/PDF/CBZ",
+  "size": 147636844,
+  "sha256": "9e31a657f9bf49ea0813ad245866c088696c6367a0e7ca19a23596fe53d6838a",
+  "notes": "fix(ui): barra de categorias em linha unica que cabe na tela",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T00:52:43Z"
+  "publishedAt": "2026-12-04T01:31:53Z"
 }
