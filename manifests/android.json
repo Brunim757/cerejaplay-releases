@@ -4,9 +4,9 @@
   "versionCode": 53,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 17165821,
-  "sha256": "17b0309b99f40e56a07a65674c56cdc22ae86ab7ba3d6ef005c88543ddf0df8d",
-  "notes": "fix(catalogo): filtro de genero de anime nao retorna mais 400",
+  "sha256": "cb38feccc94e2f78f1b06f78cfadabecda2fcd88f75056de9e8715f44e60ec6d",
+  "notes": "texto(perfil): tira nomes de API e explica audio/skip em linguagem simples",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T03:14:02Z"
+  "publishedAt": "2026-12-04T04:15:21Z"
 }
