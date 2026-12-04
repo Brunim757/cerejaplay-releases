@@ -3,10 +3,10 @@
   "version": "3.9.1",
   "versionCode": 53,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 17165821,
-  "sha256": "2d01ffb2a9bb9aae154eff616df213fe52f4107449a6b5a24d710ca8b0853f0e",
-  "notes": "nav(explorar): cria aba Explorar com busca integrada e reorganiza a navegacao",
+  "size": 17182205,
+  "sha256": "bf9095b08b514982ef7f503b42e02f948b324e2fef82367af84cd6a2bbf023a3",
+  "notes": "tv(aovivo): novo provedor OnlineTVPlayer e fallback entre provedores",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T04:21:49Z"
+  "publishedAt": "2026-12-04T04:46:24Z"
 }
