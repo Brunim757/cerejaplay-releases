@@ -3,10 +3,10 @@
   "os": "macos",
   "version": "3.9.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147687134,
-  "sha256": "f8ee3d20a64a121b90a277c9f25a7deac75a328bbbb18adf1cb7e07caeafa307",
-  "notes": "texto(perfil): tira nomes de API e explica audio/skip em linguagem simples",
+  "size": 147739296,
+  "sha256": "b72e0c335f045d2c139a5e21264c5e0dc9bb440c9a13358513a4247aa0bec28d",
+  "notes": "nav(explorar): cria aba Explorar com busca integrada e reorganiza a navegacao",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T04:13:25Z"
+  "publishedAt": "2026-12-04T04:20:17Z"
 }
