@@ -3,10 +3,10 @@
   "os": "windows",
   "version": "3.9.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 131813159,
-  "sha256": "f3e2e3ed43bae67721f3fffc31313478c55e231d5e4a535a2d150bd04e81ab93",
-  "notes": "nav(explorar): cria aba Explorar com busca integrada e reorganiza a navegacao",
+  "size": 131823806,
+  "sha256": "35eb64902b4b1e33d3053da081368b293b7952f93cb1613745f6bd84088b76cc",
+  "notes": "tv(aovivo): novo provedor OnlineTVPlayer e fallback entre provedores",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T04:24:09Z"
+  "publishedAt": "2026-12-04T04:49:04Z"
 }
