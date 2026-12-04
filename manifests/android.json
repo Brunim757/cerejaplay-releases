@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.9.1",
-  "versionCode": 53,
+  "version": "3.10.0",
+  "versionCode": 54,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 17182205,
-  "sha256": "3c41aa8c2b0aa0f5750f543f6fbc36c5ba188d2fa58ea61fce66a95eaf596554",
-  "notes": "tv(aovivo): sintonia comeca pelo sinal que responde",
+  "size": 17198597,
+  "sha256": "35d5c7b5de43ce6b46494036fb5d3d1049014c72d3938c2d92bc4d56839e82da",
+  "notes": "explorar(3.10.0): seção Descubra, gênero com todos os tipos, volta na TV ao vivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T04:55:12Z"
+  "publishedAt": "2026-12-04T05:19:36Z"
 }
