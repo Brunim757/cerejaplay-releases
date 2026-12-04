@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.9.1",
+  "version": "3.10.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119723130,
-  "sha256": "d98d9c95f41917dba9b17d56fe8634268218a7a623e249bbac2e7345773b1d4d",
-  "notes": "tv(aovivo): novo provedor OnlineTVPlayer e fallback entre provedores",
+  "size": 119781610,
+  "sha256": "7c730e59ce2b372b35331debbd4cd9eb4081f64bddba7d399eecb6b11dec0daa",
+  "notes": "explorar(3.10.0): seção Descubra, gênero com todos os tipos, volta na TV ao vivo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T04:44:43Z"
+  "publishedAt": "2026-12-04T05:19:36Z"
 }
