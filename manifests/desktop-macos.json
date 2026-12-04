@@ -3,10 +3,10 @@
   "os": "macos",
   "version": "3.9.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147760896,
-  "sha256": "51bcd3d14b72c8096ea1d737c0f70e2640901854c280cd62a14d5cf24aa43418",
-  "notes": "tv(aovivo): novo provedor OnlineTVPlayer e fallback entre provedores",
+  "size": 147766475,
+  "sha256": "f1e4603977ee5a38e5cc46c60aa3479bae5733ebd16f2abb8a8fcdc7976e48e9",
+  "notes": "tv(aovivo): sintonia comeca pelo sinal que responde",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T04:43:57Z"
+  "publishedAt": "2026-12-04T04:53:09Z"
 }
