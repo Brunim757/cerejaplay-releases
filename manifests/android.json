@@ -3,10 +3,10 @@
   "version": "3.10.0",
   "versionCode": 54,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 17198597,
-  "sha256": "35d5c7b5de43ce6b46494036fb5d3d1049014c72d3938c2d92bc4d56839e82da",
-  "notes": "explorar(3.10.0): seção Descubra, gênero com todos os tipos, volta na TV ao vivo",
+  "size": 17182213,
+  "sha256": "d9a1934f8d27b42a817fc80205eb519deb7ca7aee1a961f6923c745854435b22",
+  "notes": "inicio(3.10.0): trilhos Recomendações, Continuar assistindo, Em alta e Novidades",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T05:19:36Z"
+  "publishedAt": "2026-12-04T06:00:16Z"
 }
