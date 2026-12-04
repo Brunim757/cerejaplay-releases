@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.10.2",
+  "version": "3.10.3",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120006617,
-  "sha256": "63cb6aeaaeb04d36004d66a14e2b699693ad5f9dcf7521ecf4774e8a2da09569",
-  "notes": "explorar(3.10.2): categoria Mangas com generos, detalhe e leitor",
+  "size": 120021912,
+  "sha256": "2f7189c1e87f56302a501c970991e72bab14e186b718e511570d610a50d53f3e",
+  "notes": "chore(3.10.3): bump versao apos trailer e ajustes do manga",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T06:41:43Z"
+  "publishedAt": "2026-12-04T10:18:57Z"
 }
