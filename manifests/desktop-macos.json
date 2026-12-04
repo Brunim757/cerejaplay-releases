@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.8.1",
+  "version": "3.9.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147636844,
-  "sha256": "9e31a657f9bf49ea0813ad245866c088696c6367a0e7ca19a23596fe53d6838a",
-  "notes": "fix(ui): barra de categorias em linha unica que cabe na tela",
+  "size": 147684997,
+  "sha256": "2013950b22c49d6a7f5961bc40960c0eb171d3942a613627177809ba765dc3b0",
+  "notes": "fix(3.9.0): compila no Android e no PC",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T01:31:53Z"
+  "publishedAt": "2026-12-04T02:03:42Z"
 }
