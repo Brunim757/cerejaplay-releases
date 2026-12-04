@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.10.2",
-  "versionCode": 56,
+  "version": "3.10.3",
+  "versionCode": 57,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 17247749,
-  "sha256": "ed084110044de1f7616585bf03e7d1ac27c009c4763a6ec57ebf3ef9d0c680e6",
-  "notes": "explorar(3.10.2): categoria Mangas com generos, detalhe e leitor",
+  "sha256": "0e3fa8949271c83e07de7ae68ccc82abb8af1c9038f3531e9e3b38d28cc38e05",
+  "notes": "chore(3.10.3): bump versao apos trailer e ajustes do manga",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T06:42:10Z"
+  "publishedAt": "2026-12-04T10:15:55Z"
 }
