@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.10.0",
+  "version": "3.10.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119736958,
-  "sha256": "8b972cde3fc640ce4f2e30d71125a098196e3e68d13b7cd7a06eaa2d0771b5e4",
-  "notes": "inicio(3.10.0): trilhos Recomendações, Continuar assistindo, Em alta e Novidades",
+  "size": 119732856,
+  "sha256": "b942b7c3ec756bdc34d2e0f637fde678aab259eb392cff718acf5f16aefb04f2",
+  "notes": "chore(3.10.1): bump versao apos a correcao da Inicio (versionCode 55)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T05:58:37Z"
+  "publishedAt": "2026-12-04T06:14:38Z"
 }
