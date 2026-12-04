@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.9.0",
+  "version": "3.9.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147684997,
-  "sha256": "2013950b22c49d6a7f5961bc40960c0eb171d3942a613627177809ba765dc3b0",
-  "notes": "fix(3.9.0): compila no Android e no PC",
+  "size": 147685147,
+  "sha256": "f5eed82e908935cb1e7c132faa520de9c1eb46e6b59b129aa92bedc407e4ec1b",
+  "notes": "fix(catalogo): filtro de genero de anime nao retorna mais 400",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T02:03:42Z"
+  "publishedAt": "2026-12-04T03:12:52Z"
 }
