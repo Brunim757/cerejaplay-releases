@@ -3,10 +3,10 @@
   "os": "macos",
   "version": "3.8.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 147903731,
-  "sha256": "0480750946bf730beb67a025ee02d70151aa9a2e5eeb15ebdafa97778ffa697a",
-  "notes": "feat(3.8.0): leitor de livros embutido e novos provedores",
+  "size": 151626616,
+  "sha256": "42977bf1c23c42ea95dd383a5f52891837ecb6bebd9a9b6246b9703e52360c8d",
+  "notes": "feat(livros): estante unica, metadado separado do arquivo e leitor EPUB/PDF/CBZ",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-03T23:37:02Z"
+  "publishedAt": "2026-12-04T00:52:43Z"
 }
