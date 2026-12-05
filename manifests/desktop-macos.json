@@ -3,10 +3,10 @@
   "os": "macos",
   "version": "3.10.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 148025544,
-  "sha256": "8366e0a9b10e6c2155f8f785ae3a19ecde258d640f3faf1f90982cf4fccca442",
-  "notes": "ESSE É O ULTIMO UPDATE DESTE ANO SO TERA MAIS 1 A CADA 1 MES",
+  "size": 148193811,
+  "sha256": "483465bfdbfd10086e76df7ebe00415feee448c100aa7ab677caef1244d78981",
+  "notes": "musicas completas do cdmp3 e TV ao vivo so na Explorar",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T19:54:15Z"
+  "publishedAt": "2026-12-05T15:58:52Z"
 }
