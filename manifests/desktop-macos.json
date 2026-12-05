@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.10.6",
+  "version": "3.10.7",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 149719583,
-  "sha256": "5a21c4add9b1f8bb5d051e9aedab19854412f5b7be61880823d67b1098a4f178",
-  "notes": "fix(3.10.6): TV ao vivo no PC com controles e saida, icone do Windows",
+  "size": 149726342,
+  "sha256": "0bd6d4b1461aba766c1adf9bb9046f358afaf7b3fcbbdf3e8a1583c841bea851",
+  "notes": "fix(3.10.7): audio do PC fora da thread da interface e progresso de download",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-05T19:41:39Z"
+  "publishedAt": "2026-12-05T20:08:57Z"
 }
