@@ -3,10 +3,10 @@
   "version": "3.10.4",
   "versionCode": 58,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 17247749,
-  "sha256": "debf4c4965b5fa0ba9bd5090c62e295c7a995fb0e025162249cfc87610fa7e2b",
-  "notes": "ESSE É O ULTIMO UPDATE DESTE ANO SO TERA MAIS 1 A CADA 1 MES",
+  "size": 17280517,
+  "sha256": "37672b3e8181780d997501777580f446b75418e4058cec3355e0f8bf6cbe27ee",
+  "notes": "musicas completas do cdmp3 e TV ao vivo so na Explorar",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T19:55:49Z"
+  "publishedAt": "2026-12-05T16:01:09Z"
 }
