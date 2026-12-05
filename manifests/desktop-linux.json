@@ -3,10 +3,10 @@
   "os": "linux",
   "version": "3.10.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 119987307,
-  "sha256": "4023d9d422da2f9d9fc879ba18ff2270a68ca18f040c4a88fbe507845ce6311e",
-  "notes": "ESSE É O ULTIMO UPDATE DESTE ANO SO TERA MAIS 1 A CADA 1 MES",
+  "size": 120151333,
+  "sha256": "af1e410426648c28c0c86690f8f92db98fbdbbb36760bdc783259aeaf46be846",
+  "notes": "musicas completas do cdmp3 e TV ao vivo so na Explorar",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-04T19:54:44Z"
+  "publishedAt": "2026-12-05T15:59:49Z"
 }
