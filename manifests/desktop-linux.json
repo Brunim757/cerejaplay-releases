@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.10.4",
+  "version": "3.10.5",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120151333,
-  "sha256": "af1e410426648c28c0c86690f8f92db98fbdbbb36760bdc783259aeaf46be846",
-  "notes": "musicas completas do cdmp3 e TV ao vivo so na Explorar",
+  "size": 120778719,
+  "sha256": "44bfc912df13e31c68ac452031cd2c24210d677d7fa19ec88253c55f75834871",
+  "notes": "chore(3.10.5): bump versao apos musicas e novo icone",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-05T15:59:49Z"
+  "publishedAt": "2026-12-05T16:47:06Z"
 }
