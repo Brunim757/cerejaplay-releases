@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.10.6",
-  "versionCode": 60,
+  "version": "3.10.7",
+  "versionCode": 61,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 18029403,
-  "sha256": "6a7bd03f4b894c0acffb605ba20b063a85871bdd1cd4ab3ede5a8b2ac0bb0170",
-  "notes": "fix(3.10.6): TV ao vivo no PC com controles e saida, icone do Windows",
+  "size": 18013019,
+  "sha256": "8c34acb710e3dc792e10f122c65f38ba238e7275d70973fa4e6344b72f41775a",
+  "notes": "fix(3.10.7): audio do PC fora da thread da interface e progresso de download",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-05T19:43:06Z"
+  "publishedAt": "2026-12-05T20:10:44Z"
 }
