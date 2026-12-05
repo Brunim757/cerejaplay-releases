@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.10.6",
+  "version": "3.10.7",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120784938,
-  "sha256": "c31bb3431e411ada96e66cbecc640fd6f75ef0b67c0140fb3d960fb6fb8f359c",
-  "notes": "fix(3.10.6): TV ao vivo no PC com controles e saida, icone do Windows",
+  "size": 120791768,
+  "sha256": "61facbd0c5f6003af86b5104a5c71cfc864abaa9e59e6ab5f6a547114bdb263e",
+  "notes": "fix(3.10.7): audio do PC fora da thread da interface e progresso de download",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-05T19:43:05Z"
+  "publishedAt": "2026-12-05T20:10:47Z"
 }
