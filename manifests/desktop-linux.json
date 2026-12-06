@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.11.1",
+  "version": "3.11.2",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120844730,
-  "sha256": "55a53dac652e52287a968a982ae7b49315f36db3270bd4055e7be504e0934ba2",
-  "notes": "feat(3.11.1): novelas da Globo via TMDB e provedores",
+  "size": 120893129,
+  "sha256": "70d4c4aa3cd327627408d4bb2a8a029c7e1e8f3b5e29567bf02c50fdc65d3b8b",
+  "notes": "feat(3.11.2): provedor NovelasFlix para novelas (HLS dublado/legendado)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-06T21:23:36Z"
+  "publishedAt": "2026-12-06T22:30:29Z"
 }
