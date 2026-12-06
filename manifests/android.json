@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.10.7",
-  "versionCode": 61,
+  "version": "3.11.0",
+  "versionCode": 62,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 18013019,
-  "sha256": "8c34acb710e3dc792e10f122c65f38ba238e7275d70973fa4e6344b72f41775a",
-  "notes": "fix(3.10.7): audio do PC fora da thread da interface e progresso de download",
+  "size": 18111323,
+  "sha256": "757cfc48b8d1810bd2457ba47e05775d1287bf485a9abca65122c246d957c1ad",
+  "notes": "Merge pull request #5 from Brunim757/novelas-globo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-05T20:10:44Z"
+  "publishedAt": "2026-12-06T20:50:32Z"
 }
