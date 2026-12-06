@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.10.7",
+  "version": "3.11.0",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120791768,
-  "sha256": "61facbd0c5f6003af86b5104a5c71cfc864abaa9e59e6ab5f6a547114bdb263e",
-  "notes": "fix(3.10.7): audio do PC fora da thread da interface e progresso de download",
+  "size": 121130274,
+  "sha256": "166817796b6f365ac58714bbd01de2757837aa1d8030b1a737df13662ae6b267",
+  "notes": "Merge pull request #5 from Brunim757/novelas-globo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-05T20:10:47Z"
+  "publishedAt": "2026-12-06T20:50:43Z"
 }
