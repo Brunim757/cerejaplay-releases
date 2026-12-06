@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.11.0",
+  "version": "3.11.1",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 150065157,
-  "sha256": "f1d88e9f05df94ef50ab1084a19b52d269e770b6202337d53229cee4647a880b",
-  "notes": "Merge pull request #5 from Brunim757/novelas-globo",
+  "size": 149779433,
+  "sha256": "09e337476d0b01451e61035fc84324f2420ac352403886404886d9a8f865eefb",
+  "notes": "feat(3.11.1): novelas da Globo via TMDB e provedores",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-06T20:50:04Z"
+  "publishedAt": "2026-12-06T21:22:43Z"
 }
