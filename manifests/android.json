@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.0",
-  "versionCode": 62,
+  "version": "3.11.1",
+  "versionCode": 63,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 18111323,
-  "sha256": "757cfc48b8d1810bd2457ba47e05775d1287bf485a9abca65122c246d957c1ad",
-  "notes": "Merge pull request #5 from Brunim757/novelas-globo",
+  "size": 18029403,
+  "sha256": "43c26d36f04dcf5215d7a19e15d83013710a2b873e5671c67fb6c108f89942e1",
+  "notes": "feat(3.11.1): novelas da Globo via TMDB e provedores",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-06T20:50:32Z"
+  "publishedAt": "2026-12-06T21:23:45Z"
 }
