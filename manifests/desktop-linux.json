@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.11.2",
+  "version": "3.11.3",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120893129,
-  "sha256": "70d4c4aa3cd327627408d4bb2a8a029c7e1e8f3b5e29567bf02c50fdc65d3b8b",
-  "notes": "feat(3.11.2): provedor NovelasFlix para novelas (HLS dublado/legendado)",
+  "size": 120894587,
+  "sha256": "7fd606a6d4b0fe63005fe8114c1ebad08612f0c4c7e0dbc565fb6e9775e292f6",
+  "notes": "feat(3.11.3): app de PC abre em modo cinema (tela cheia, sem moldura, sai com Esc)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-06T22:30:29Z"
+  "publishedAt": "2026-12-07T01:31:05Z"
 }
