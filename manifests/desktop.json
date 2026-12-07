@@ -1,11 +1,11 @@
 {
   "app": "desktop",
-  "version": "3.11.2",
+  "version": "3.11.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 132557274,
-  "sha256": "aa26800cd9384d4f2fe34fc5040b2e1de251925c7d1c7b72f9b27f3ff3ff9d2a",
-  "notes": "feat(3.11.2): provedor NovelasFlix para novelas (HLS dublado/legendado)",
+  "size": 132584804,
+  "sha256": "1c7f7baa4970f5c85931aae3aa1a1ee92a7d2405dc067468db21bff2ba9d89de",
+  "notes": "fix(3.11.4): fechar o titulo volta para a aba de origem, nao para o inicio",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-06T22:33:15Z"
+  "publishedAt": "2026-12-07T01:42:39Z"
 }
