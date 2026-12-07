@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.11.3",
+  "version": "3.11.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 149829151,
-  "sha256": "eaa0c252d0f0860f77eb50ecbb6deacf37e8ed802ffb5c257adf837c2f93c19b",
-  "notes": "feat(3.11.3): app de PC abre em modo cinema (tela cheia, sem moldura, sai com Esc)",
+  "size": 149848758,
+  "sha256": "104548694553643620d20f510d96d9de5098a42a7f537b65d4e65a162417e5a1",
+  "notes": "fix(3.11.4): fechar o titulo volta para a aba de origem, nao para o inicio",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-07T01:30:09Z"
+  "publishedAt": "2026-12-07T01:39:40Z"
 }
