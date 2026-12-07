@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.3",
-  "versionCode": 65,
+  "version": "3.11.4",
+  "versionCode": 66,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 18045787,
-  "sha256": "dfe4d0e70bf249e2489b4b5f83a28ceba75b7a27231b030d87a2fd4386dd0c88",
-  "notes": "feat(3.11.3): app de PC abre em modo cinema (tela cheia, sem moldura, sai com Esc)",
+  "sha256": "dbb100859c0aceb25b2a8569f032e4e5f8958faf6bbde6e1c17c1fdcc6ae1162",
+  "notes": "fix(3.11.4): fechar o titulo volta para a aba de origem, nao para o inicio",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-07T01:32:26Z"
+  "publishedAt": "2026-12-07T01:41:32Z"
 }
