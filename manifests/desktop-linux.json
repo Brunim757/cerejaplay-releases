@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.11.3",
+  "version": "3.11.4",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120894587,
-  "sha256": "7fd606a6d4b0fe63005fe8114c1ebad08612f0c4c7e0dbc565fb6e9775e292f6",
-  "notes": "feat(3.11.3): app de PC abre em modo cinema (tela cheia, sem moldura, sai com Esc)",
+  "size": 120913907,
+  "sha256": "2f9efdf5d055bf491ca90a2c37b040187367e32e66a0d19f7af8eb6c89d03854",
+  "notes": "fix(3.11.4): fechar o titulo volta para a aba de origem, nao para o inicio",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-07T01:31:05Z"
+  "publishedAt": "2026-12-07T01:40:43Z"
 }
