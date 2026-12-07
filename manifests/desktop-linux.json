@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.11.4",
+  "version": "3.11.5",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120913907,
-  "sha256": "2f9efdf5d055bf491ca90a2c37b040187367e32e66a0d19f7af8eb6c89d03854",
-  "notes": "fix(3.11.4): fechar o titulo volta para a aba de origem, nao para o inicio",
+  "size": 120990552,
+  "sha256": "67efed090ceaf6ad80d477ebc88e683f9e617169774b79a6ebc279a24453cdcf",
+  "notes": "feat(providers): adiciona Cinejoy (Febbox) com token (cookie ui) nos Ajustes",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-07T01:40:43Z"
+  "publishedAt": "2026-12-07T03:48:06Z"
 }
