@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.11.5",
+  "version": "3.11.6",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 149929497,
-  "sha256": "a065c9929b413b77161be152046cd6532f5e5bb3833404374b52a5cd24040c76",
-  "notes": "feat(providers): adiciona Cinejoy (Febbox) com token (cookie ui) nos Ajustes",
+  "size": 149928570,
+  "sha256": "f3c543234dc7a42e1a837d0a39aa28d6ca47df0de954cc2811d8ec3373bc7c37",
+  "notes": "fix(3.11.6): tira o foco ao abrir uma camada; desliga o Cinejoy",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-07T03:47:08Z"
+  "publishedAt": "2026-12-08T00:46:32Z"
 }
