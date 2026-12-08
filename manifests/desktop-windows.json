@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.11.5",
+  "version": "3.11.6",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 132648343,
-  "sha256": "d98ac2808677f6892bd255416f0c7f64d792cf6e587db724f148ea8237023c1f",
-  "notes": "feat(providers): adiciona Cinejoy (Febbox) com token (cookie ui) nos Ajustes",
+  "size": 132656346,
+  "sha256": "d3233cf61c3970fb780f3ecf0826a0d14eaf94f98efd88544c729f8352352602",
+  "notes": "fix(3.11.6): tira o foco ao abrir uma camada; desliga o Cinejoy",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-07T03:51:34Z"
+  "publishedAt": "2026-12-08T00:51:58Z"
 }
