@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.5",
-  "versionCode": 67,
+  "version": "3.11.6",
+  "versionCode": 68,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 18062171,
-  "sha256": "37ee6376d31b35fd734fa39e714786cdc53a966c94543588bbcc36e00a4452a5",
-  "notes": "feat(providers): adiciona Cinejoy (Febbox) com token (cookie ui) nos Ajustes",
+  "sha256": "60554ae1e7d6b7d4d0bce9109d334e6cae591b9b2b675265d01e05c60e83cc37",
+  "notes": "fix(3.11.6): tira o foco ao abrir uma camada; desliga o Cinejoy",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-07T03:48:29Z"
+  "publishedAt": "2026-12-08T00:48:56Z"
 }
