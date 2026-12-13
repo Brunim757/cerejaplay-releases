@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.11.11",
+  "version": "3.11.12",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 121079815,
-  "sha256": "0c4d7782aa6debc0a2e96dc953639670954fb26cd6513c1e30a44bb9a2111135",
-  "notes": "fix(3.11.11): Pomfy usa o segundo servidor (FlyFile) e nao fecha o video quando a fonte nao abre",
+  "size": 121080027,
+  "sha256": "166a37e81d6d1ac67973f13e468f4f16992065708362b6b67663dffc6a705bd0",
+  "notes": "fix(3.11.12): no PC o HLS multi-faixa para de engasgar (faixa de video fixa)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T22:15:49Z"
+  "publishedAt": "2026-12-13T22:51:31Z"
 }
