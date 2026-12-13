@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.11.7",
+  "version": "3.11.8",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 120998973,
-  "sha256": "345e7ea7f4ee80afd927c062387701e421bc1044f236b5a2cdf58ea6e467ec5d",
-  "notes": "fix(3.11.7): modo cinema so no player (Android e PC) e teclado ao abrir titulo",
+  "size": 121018477,
+  "sha256": "2c7e03e311741ab9350ae930be9c8b8106c9fe6fe1d2aed230f7d659c244a8f8",
+  "notes": "fix(3.11.8): player do PC fora da thread da interface e teclado no Android",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T18:30:27Z"
+  "publishedAt": "2026-12-13T20:23:52Z"
 }
