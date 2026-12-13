@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.11",
-  "versionCode": 73,
+  "version": "3.11.12",
+  "versionCode": 74,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 18078555,
-  "sha256": "4c3ed39d1ec30ea7729a2e1052a06a554542bf88320497b4b469adc9c23536a0",
-  "notes": "fix(3.11.11): Pomfy usa o segundo servidor (FlyFile) e nao fecha o video quando a fonte nao abre",
+  "sha256": "e4a7b622cf3999bb69683c3b7563a6b427e7267b46c047574a543e737fcd5567",
+  "notes": "fix(3.11.12): no PC o HLS multi-faixa para de engasgar (faixa de video fixa)",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T22:16:33Z"
+  "publishedAt": "2026-12-13T22:52:38Z"
 }
