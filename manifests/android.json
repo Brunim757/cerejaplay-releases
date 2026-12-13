@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.9",
-  "versionCode": 71,
+  "version": "3.11.10",
+  "versionCode": 72,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 18078555,
-  "sha256": "0272466bde55b90c9a81aab2a3c8f766440ae132ef0ef450fb2a4fbc02e3e0ff",
-  "notes": "fix(3.11.9): PC espera a superficie de video ficar pronta e nao fica mais na tela preta",
+  "sha256": "61708e60d4a8f8b49236b4bf564840d99abf923b6a32970236dc33433440e083",
+  "notes": "fix(3.11.10): Esc nao fecha mais o app e PC sem imagem recarrega em software",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T21:18:27Z"
+  "publishedAt": "2026-12-13T21:53:11Z"
 }
