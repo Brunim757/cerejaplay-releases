@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.11.7",
+  "version": "3.11.8",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 149933606,
-  "sha256": "244e4240887809fb85f464b045daa7ae83eec783965de6facec6b1b3d96b369d",
-  "notes": "fix(3.11.7): modo cinema so no player (Android e PC) e teclado ao abrir titulo",
+  "size": 149953532,
+  "sha256": "900457c41876bce250404c059db40b4be302e9ef47bfd66fc0910f31b2b31bbb",
+  "notes": "fix(3.11.8): player do PC fora da thread da interface e teclado no Android",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T18:29:18Z"
+  "publishedAt": "2026-12-13T20:23:22Z"
 }
