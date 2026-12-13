@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.6",
-  "versionCode": 68,
+  "version": "3.11.7",
+  "versionCode": 69,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 18062171,
-  "sha256": "60554ae1e7d6b7d4d0bce9109d334e6cae591b9b2b675265d01e05c60e83cc37",
-  "notes": "fix(3.11.6): tira o foco ao abrir uma camada; desliga o Cinejoy",
+  "size": 18078555,
+  "sha256": "999324f19a0f418ddea5f7d7c4ae45cac2e33a83144585a0ad8fb9c4d9106adb",
+  "notes": "fix(3.11.7): modo cinema so no player (Android e PC) e teclado ao abrir titulo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-08T00:48:56Z"
+  "publishedAt": "2026-12-13T18:31:15Z"
 }
