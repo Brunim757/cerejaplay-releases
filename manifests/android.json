@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.7",
-  "versionCode": 69,
+  "version": "3.11.8",
+  "versionCode": 70,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 18078555,
-  "sha256": "999324f19a0f418ddea5f7d7c4ae45cac2e33a83144585a0ad8fb9c4d9106adb",
-  "notes": "fix(3.11.7): modo cinema so no player (Android e PC) e teclado ao abrir titulo",
+  "sha256": "953bbff39625224372288a43cc4a6ea30c86a6e81bcbd6ea252f8ef072d26793",
+  "notes": "fix(3.11.8): player do PC fora da thread da interface e teclado no Android",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T18:31:15Z"
+  "publishedAt": "2026-12-13T20:24:46Z"
 }
