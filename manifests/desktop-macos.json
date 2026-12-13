@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.11.6",
+  "version": "3.11.7",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 149928570,
-  "sha256": "f3c543234dc7a42e1a837d0a39aa28d6ca47df0de954cc2811d8ec3373bc7c37",
-  "notes": "fix(3.11.6): tira o foco ao abrir uma camada; desliga o Cinejoy",
+  "size": 149933606,
+  "sha256": "244e4240887809fb85f464b045daa7ae83eec783965de6facec6b1b3d96b369d",
+  "notes": "fix(3.11.7): modo cinema so no player (Android e PC) e teclado ao abrir titulo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-08T00:46:32Z"
+  "publishedAt": "2026-12-13T18:29:18Z"
 }
