@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.11.6",
+  "version": "3.11.7",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 132656346,
-  "sha256": "d3233cf61c3970fb780f3ecf0826a0d14eaf94f98efd88544c729f8352352602",
-  "notes": "fix(3.11.6): tira o foco ao abrir uma camada; desliga o Cinejoy",
+  "size": 132666706,
+  "sha256": "86bff6a3f60813743c63542298fc04fb1cd32baa060dbe0412570005b80a73ff",
+  "notes": "fix(3.11.7): modo cinema so no player (Android e PC) e teclado ao abrir titulo",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-08T00:51:58Z"
+  "publishedAt": "2026-12-13T18:34:24Z"
 }
