@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.8",
-  "versionCode": 70,
+  "version": "3.11.9",
+  "versionCode": 71,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
   "size": 18078555,
-  "sha256": "953bbff39625224372288a43cc4a6ea30c86a6e81bcbd6ea252f8ef072d26793",
-  "notes": "fix(3.11.8): player do PC fora da thread da interface e teclado no Android",
+  "sha256": "0272466bde55b90c9a81aab2a3c8f766440ae132ef0ef450fb2a4fbc02e3e0ff",
+  "notes": "fix(3.11.9): PC espera a superficie de video ficar pronta e nao fica mais na tela preta",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T20:24:46Z"
+  "publishedAt": "2026-12-13T21:18:27Z"
 }
