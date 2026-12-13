@@ -1,11 +1,11 @@
 {
   "app": "desktop",
-  "version": "3.11.7",
+  "version": "3.11.8",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 132666706,
-  "sha256": "86bff6a3f60813743c63542298fc04fb1cd32baa060dbe0412570005b80a73ff",
-  "notes": "fix(3.11.7): modo cinema so no player (Android e PC) e teclado ao abrir titulo",
+  "size": 132683515,
+  "sha256": "cf9815c890171de9946259759db8e6733bdcb53be363f1224dc4baca2f22d5b4",
+  "notes": "fix(3.11.8): player do PC fora da thread da interface e teclado no Android",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T18:34:24Z"
+  "publishedAt": "2026-12-13T20:26:28Z"
 }
