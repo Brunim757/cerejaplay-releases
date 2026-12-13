@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.11.9",
+  "version": "3.11.10",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 149954800,
-  "sha256": "11068c4395968067d5fb7ba8ecb5f1d04ab7a720ef7e32c6b7b67930f1783cdf",
-  "notes": "fix(3.11.9): PC espera a superficie de video ficar pronta e nao fica mais na tela preta",
+  "size": 149966182,
+  "sha256": "19ec9f0be0b4913527d1029038800f7a6081b694cf966072f3269b355a827c81",
+  "notes": "fix(3.11.10): Esc nao fecha mais o app e PC sem imagem recarrega em software",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T21:16:24Z"
+  "publishedAt": "2026-12-13T21:51:48Z"
 }
