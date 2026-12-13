@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "windows",
-  "version": "3.11.9",
+  "version": "3.11.10",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/CerejaPlay-Setup.exe",
-  "size": 132686662,
-  "sha256": "e38c55162bdb59e5ae07f5f470bd35bc3c62d7d68329dde1bc05cc0797e113ee",
-  "notes": "fix(3.11.9): PC espera a superficie de video ficar pronta e nao fica mais na tela preta",
+  "size": 132698851,
+  "sha256": "08fa273645f5114bb9f95ed83f11d56768089783623e0052f19db4066bbb4a98",
+  "notes": "fix(3.11.10): Esc nao fecha mais o app e PC sem imagem recarrega em software",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T21:22:32Z"
+  "publishedAt": "2026-12-13T21:55:19Z"
 }
