@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.11.12",
+  "version": "3.11.14",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 121080027,
-  "sha256": "166a37e81d6d1ac67973f13e468f4f16992065708362b6b67663dffc6a705bd0",
-  "notes": "fix(3.11.12): no PC o HLS multi-faixa para de engasgar (faixa de video fixa)",
+  "size": 121020541,
+  "sha256": "cb7796585e6ee36ea9701834fe1d70b3412f118e97d66c34052dc883db033404",
+  "notes": "feat(3.11.14): adiciona provedor Rivo (f.rivo.st) com HLS multi-áudio e legenda PT-BR",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T22:51:31Z"
+  "publishedAt": "2026-12-17T18:21:39Z"
 }
