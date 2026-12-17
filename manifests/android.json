@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.12",
-  "versionCode": 74,
+  "version": "3.11.14",
+  "versionCode": 76,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 18078555,
-  "sha256": "e4a7b622cf3999bb69683c3b7563a6b427e7267b46c047574a543e737fcd5567",
-  "notes": "fix(3.11.12): no PC o HLS multi-faixa para de engasgar (faixa de video fixa)",
+  "size": 18062171,
+  "sha256": "c3743bd540a24edbd6a37406993b2da18e182259578ff81fb4fd55c439aee0a3",
+  "notes": "feat(3.11.14): adiciona provedor Rivo (f.rivo.st) com HLS multi-áudio e legenda PT-BR",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T22:52:38Z"
+  "publishedAt": "2026-12-17T18:23:32Z"
 }
