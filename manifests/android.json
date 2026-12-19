@@ -1,12 +1,12 @@
 {
   "app": "android",
-  "version": "3.11.14",
-  "versionCode": 76,
+  "version": "3.11.18",
+  "versionCode": 80,
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/android-latest/cerejaplay-android.apk",
-  "size": 18062171,
-  "sha256": "c3743bd540a24edbd6a37406993b2da18e182259578ff81fb4fd55c439aee0a3",
-  "notes": "feat(3.11.14): adiciona provedor Rivo (f.rivo.st) com HLS multi-áudio e legenda PT-BR",
+  "size": 18111323,
+  "sha256": "4ef1be0f1cfd7a8d2657839e133a136af47e8eacf308e265915baea173ab7dd3",
+  "notes": "feat(3.11.18): adiciona provedor VidQueen e cobre o 111flix",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-17T18:23:32Z"
+  "publishedAt": "2026-12-19T14:17:54Z"
 }
