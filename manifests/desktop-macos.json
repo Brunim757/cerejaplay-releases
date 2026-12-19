@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "macos",
-  "version": "3.11.12",
+  "version": "3.11.18",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-macos.zip",
-  "size": 150015378,
-  "sha256": "f4d2ec992746926548b6bba1601a8662f829135c163dfc1b3ab9a5a3a9010889",
-  "notes": "fix(3.11.12): no PC o HLS multi-faixa para de engasgar (faixa de video fixa)",
+  "size": 150141594,
+  "sha256": "127fc6e9e88e72a6cacb5d3707efac492824201c0d1496bedcc95484002e6bf7",
+  "notes": "feat(3.11.18): adiciona provedor VidQueen e cobre o 111flix",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-13T22:50:23Z"
+  "publishedAt": "2026-12-19T14:19:37Z"
 }
