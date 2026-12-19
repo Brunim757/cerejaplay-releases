@@ -1,12 +1,12 @@
 {
   "app": "desktop",
   "os": "linux",
-  "version": "3.11.14",
+  "version": "3.11.18",
   "url": "https://github.com/Brunim757/cerejaplay-releases/releases/download/desktop-latest/cerejaplay-desktop-linux.zip",
-  "size": 121020541,
-  "sha256": "cb7796585e6ee36ea9701834fe1d70b3412f118e97d66c34052dc883db033404",
-  "notes": "feat(3.11.14): adiciona provedor Rivo (f.rivo.st) com HLS multi-áudio e legenda PT-BR",
+  "size": 121202448,
+  "sha256": "5ee8bae1e95e0fe7264d9a2c585fa7a1b9437e1545b29ded7ade290a8a4f3e2e",
+  "notes": "feat(3.11.18): adiciona provedor VidQueen e cobre o 111flix",
   "forceUpdate": false,
   "minSupported": "1.0.0",
-  "publishedAt": "2026-12-17T18:21:39Z"
+  "publishedAt": "2026-12-19T14:17:47Z"
 }
